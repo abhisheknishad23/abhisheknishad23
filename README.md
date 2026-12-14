@@ -66,7 +66,8 @@ I am continuously building projects to strengthen my understanding of:
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=abhisheknishad23&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 ## 📫 Connect With Me
-- 🌐 Portfolio: https://abhisheknishad.netlify.app  
+- 🌐 Portfolio: https://abhisheknishad23.github.io/Abhishek-Portfolio/
+-  https://abhisheknishad.netlify.app  
 - ✉️ Email: iabhisheku4@gmail.com
 - 💼 LinkedIn:https://www.linkedin.com/in/abhishek-nishad-9b0251234
 
